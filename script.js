@@ -26,13 +26,9 @@ const projects = [
     links: []
   },
   {
-    name: "Solflux", icon: "S", status: "Devnet",
-    short: "Solana NFT platform with minting, staking and unstaking.",
-    tags: ["Solana", "Anchor", "NFT", "Devnet"],
-    about: "Solflux is an NFT platform on Solana built with the Anchor framework. Users can mint NFTs, stake them and unstake them again, all running on Devnet.",
-    features: ["NFT minting", "Staking and unstaking flow", "Anchor programs deployed on Devnet"],
-    links: []
-  },
+  name: "Startale Quest",
+  icon: "🎮",
+  status:
   {
     name: "Soldot", icon: "D", status: "Built",
     short: "Gamified Solana dApp with streaks, tasks and leaderboards.",
