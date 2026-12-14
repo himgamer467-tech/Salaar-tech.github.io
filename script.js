@@ -108,7 +108,7 @@ const projects = [
     features: ["Teacher and student roles", "Firebase authentication and Firestore", "Notes sharing and uploads"],
     links: []
   }
-];;
+];
 
 const grid = document.getElementById("projectGrid");
 const modal = document.getElementById("modal");
