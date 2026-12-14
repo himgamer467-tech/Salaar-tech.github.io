@@ -28,16 +28,17 @@ const projects = [
   },
   {
     name: "Startale Sky Quest", icon: "🎮", status: "Live",
-    short: "A community-made retro pixel platformer featuring Astro characters, multiple levels and a global leaderboard.",
+    short: "A retro pixel-art adventure built around 12 Astro community characters, six levels and a global leaderboard.",
     tags: ["Startale", "Soneium", "Game", "Web3"],
-    about: "Startale Sky Quest is a community-made game experiment, not an official Startale product. It brings a retro platformer experience together with a Web3 community theme.",
+    about: "Startale Sky Quest is a community-built pixel platformer created around the Startale community. Players can jump into a retro-style adventure with Astro characters, explore levels, collect Astro Disc Tokens and compete on the leaderboard. It is an independent community project, not an official Startale product.",
     features: [
-      "12 playable Astro characters",
+      "12 Astro characters, each representing members of the community",
       "6 levels with Adventure and Endless Run modes",
-      "Astro Disc collectibles and a global leaderboard",
-      "Designed so players can enjoy the game without being forced to connect a wallet"
+      "Astro Disc Token collectibles and a global leaderboard",
+      "Play-first experience: wallet connection is optional, not mandatory",
+      "A low-cost optional character mint concept for players who want an on-chain collectible"
     ],
-    progress: "The game is live as a community project. Wallet connection is optional; the focus is to let people play first and explore Web3 features when they choose.",
+    progress: "The game is live as a community project. The core idea is simple: let everyone enjoy the game first, then give interested players an optional Web3 path. Startale wallet connectivity and an affordable optional Astro mint are part of the planned direction; do not treat these as fully shipped until verified in the live game.",
     links: [
       { label: "Play Game", url: "https://startale-sky-quest.vercel.app" },
       { label: "GitHub", url: "https://github.com/himgamer467-tech/STARTALE-SKY-QUEST" }
