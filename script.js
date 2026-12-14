@@ -14,54 +14,101 @@ document.getElementById("skills").innerHTML = skills.map(s => '<span class="skil
 const projects = [
   {
     name: "ARC Hub", icon: "A", status: "In progress",
-    short: "An original Web3 Super dApp for Arc Testnet with real wallet and on-chain actions.",
-    tags: ["Arc Testnet", "USDC", "Wallet", "Vercel"],
-    about: "ARC Hub is my own Super dApp for Circle's Arc Testnet (Chain ID 5042002, USDC as the native gas token). It is inspired by the Startale super app idea but built from scratch, and every feature is meant to use real blockchain transactions instead of mocked data.",
+    short: "A Web3 Super dApp concept for Arc Testnet, with wallet connectivity and on-chain actions.",
+    tags: ["Arc Testnet", "USDC", "Wallet", "Web3"],
+    about: "ARC Hub is an independent Super dApp project for Circle's Arc Testnet. The goal is to bring useful Web3 tools together in one place, with real wallet connectivity and on-chain interactions.",
     features: [
-      "Wallet connect with automatic Arc Testnet detection and live balances",
-      "Send, Receive and session-based Activity with real transaction hashes",
-      "Planned: Swap, Earn (staking), Quests, Payments, Portfolio, Mini Apps, Leaderboard, Faucet, Referral"
+      "Wallet connection and Arc Testnet network detection",
+      "Live balance display",
+      "Send, receive and transaction activity",
+      "Planned modules include swaps, quests, payments and mini apps"
     ],
-    progress: "Phase 1 (wallet connect, network detection, balance) and Phase 2 (send, receive, activity) are deployed on Vercel and tested with MetaMask.",
+    progress: "Early phases focus on wallet connection, network detection, balances, send and receive flows. Features are being developed and tested incrementally.",
     links: []
   },
   {
-  name: "Startale Quest",
-  icon: "🎮",
-  status:
+    name: "Startale Sky Quest", icon: "🎮", status: "Live",
+    short: "A community-made retro pixel platformer featuring Astro characters, multiple levels and a global leaderboard.",
+    tags: ["Startale", "Soneium", "Game", "Web3"],
+    about: "Startale Sky Quest is a community-made game experiment, not an official Startale product. It brings a retro platformer experience together with a Web3 community theme.",
+    features: [
+      "12 playable Astro characters",
+      "6 levels with Adventure and Endless Run modes",
+      "Astro Disc collectibles and a global leaderboard",
+      "Designed so players can enjoy the game without being forced to connect a wallet"
+    ],
+    progress: "The game is live as a community project. Wallet connection is optional; the focus is to let people play first and explore Web3 features when they choose.",
+    links: [
+      { label: "Play Game", url: "https://startale-sky-quest.vercel.app" },
+      { label: "GitHub", url: "https://github.com/himgamer467-tech/STARTALE-SKY-QUEST" }
+    ]
+  },
   {
-    name: "Soldot", icon: "D", status: "Built",
-    short: "Gamified Solana dApp with streaks, tasks and leaderboards.",
+    name: "Drop App", icon: "D", status: "In development",
+    short: "A mobile-first, AI-powered Web3 Super App built around the Sui ecosystem.",
+    tags: ["Sui", "Move", "AI", "Next.js"],
+    about: "Drop App is a Sui-based Web3 Super App concept: Everything Web3. One Drop. It brings wallet tools, community activities, mini apps and AI assistance into a single mobile-first experience.",
+    features: [
+      "Wallet connect, balances, send, receive and transaction history",
+      "Swap integration planned around DeepBook V3 Testnet",
+      "Daily check-ins, points, missions, referrals and leaderboard",
+      "Mini apps, games, developer portal and an AI assistant",
+      "Move smart-contract experiments"
+    ],
+    progress: "The repository includes working local prototypes and test coverage. Several wallet, swap, sign-in and NFT flows still require live Sui Testnet configuration and verification. It is a development project, not a production-ready financial service.",
+    links: [
+      { label: "GitHub", url: "https://github.com/himgamer467-tech/drop-app" }
+    ]
+  },
+  {
+    name: "Dil Chain", icon: "D", status: "Prototype",
+    short: "An early EVM-compatible Layer 1 blockchain experiment using Besu and QBFT concepts.",
+    tags: ["EVM", "Hyperledger Besu", "QBFT", "Chain ID 7777"],
+    about: "Dil Chain is an independent learning and builder project exploring how to design an EVM-compatible blockchain and its supporting developer infrastructure.",
+    features: [
+      "EVM-compatible network design",
+      "Hyperledger Besu and QBFT validator-network configuration",
+      "Prototype JSON-RPC endpoint and network configuration",
+      "Validation workflows and documentation in GitHub"
+    ],
+    progress: "Early prototype stage. Chain ID 7777 is a proposed network setting; the public production network and validator infrastructure are not live.",
+    links: [
+      { label: "GitHub", url: "https://github.com/himgamer467-tech/Dil-Chain-" }
+    ]
+  },
+  {
+    name: "Soldot", icon: "S", status: "Built",
+    short: "A gamified Solana dApp concept with streaks, tasks and leaderboards.",
     tags: ["Solana", "Next.js", "Prisma", "Wallet Auth"],
-    about: "Soldot is a gamified Solana dApp that keeps users coming back with streaks and tasks. It comes with a production-style starter kit: a Prisma schema, Next.js API routes and wallet connect logic.",
+    about: "Soldot explores a gamified Solana experience that encourages repeat engagement through streaks, tasks and leaderboards.",
     features: ["Daily streak system", "Task tracking", "Leaderboards", "Wallet-based authentication"],
     links: []
   },
   {
     name: "Fruit Slice", icon: "F", status: "Live",
-    short: "Fruit slicing game with an on-chain leaderboard on Story.",
+    short: "A browser fruit-slicing game with an on-chain leaderboard experiment on Story.",
     tags: ["Story Protocol", "Solidity", "Game", "GitHub Pages"],
-    about: "Fruit Slice is a browser game deployed on GitHub Pages. A Solidity smart contract on Story Mainnet stores player scores, so the leaderboard lives on-chain.",
-    features: ["Playable fruit slicing game", "Solidity leaderboard contract on Story Mainnet", "Hosted on GitHub Pages"],
+    about: "Fruit Slice is a browser game experiment that connects gameplay with a Solidity-based score leaderboard on Story.",
+    features: ["Playable fruit-slicing game", "On-chain leaderboard experiment", "Browser-based gameplay"],
     links: []
   },
   {
     name: "NovaSphere", icon: "N", status: "Built",
-    short: "Dark, futuristic landing page for a Web3 SuperApp.",
+    short: "A dark, futuristic landing-page concept for a Web3 Super App.",
     tags: ["HTML", "CSS", "JavaScript", "UI"],
-    about: "NovaSphere is a landing page concept for a Web3 SuperApp, inspired by Startale, with a dark and futuristic look.",
-    features: ["Dark futuristic design", "Responsive layout", "SuperApp style sections"],
+    about: "NovaSphere is a visual landing-page concept for a Web3 Super App, exploring a dark futuristic interface and responsive layouts.",
+    features: ["Dark visual direction", "Responsive layout", "Super App-style sections"],
     links: []
   },
   {
     name: "Notes App", icon: "K", status: "Built",
-    short: "Notes sharing app for teachers and students.",
+    short: "A notes-sharing app concept for teachers and students.",
     tags: ["Android", "Kotlin", "Firebase", "React Native"],
-    about: "A notes app for teachers and students. The Android version uses Kotlin with Firestore and Firebase Auth, and an earlier version was built with React Native (Expo).",
-    features: ["Teacher and student roles", "Firebase Auth and Firestore", "Notes uploading"],
+    about: "A notes-sharing application concept for teachers and students, with role-based experiences and Firebase-backed features.",
+    features: ["Teacher and student roles", "Firebase authentication and Firestore", "Notes sharing and uploads"],
     links: []
   }
-];
+];;
 
 const grid = document.getElementById("projectGrid");
 const modal = document.getElementById("modal");
