@@ -196,3 +196,19 @@ footer { background: #222; color: white; text-align: center; padding: 2rem; }
 .update-card h3 { color: #333; margin-bottom: 0.3rem; font-size: 1.1rem; }
 .update-card p { color: #666; font-size: 0.95rem; margin-bottom: 0.6rem; }
 .update-card .more { color: #667eea; font-weight: bold; font-size: 0.9rem; }
+
+
+/* Mobile layout improvements */
+@media (max-width: 700px) {
+  .navbar .container { align-items: flex-start; }
+  .nav-links { gap: 10px 14px; font-size: 0.88rem; }
+  .hero { padding: 64px 0; }
+  .hero-content, .about-content { flex-direction: column; gap: 28px; }
+  .hero-text h2 { font-size: clamp(2rem, 9vw, 3rem); }
+  .hero-text p { font-size: 1.1rem; }
+  .hero-image img, .about-image img { max-width: 280px; }
+  .projects, .ecosystems, .updates, .about { padding: 56px 0; }
+  .project-grid, .eco-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .project-banner { height: 96px; }
+  .section-sub { margin-bottom: 2rem; }
+}
